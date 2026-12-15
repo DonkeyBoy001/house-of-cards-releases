@@ -17,7 +17,7 @@
 
    只需要这一次。
 3. 注册账号。
-4. 设置 → 授权：填好俱乐部和联系方式，生成申请码，发到 **zhouzhaoyu111@gmail.com**。收到授权后粘贴进去就能记账了。没有授权时账本只能查看。授权从粘贴那一刻开始计时。
+4. 设置 → 授权：填好俱乐部和联系方式，生成申请码，发到 **hello@houseofcardsapp.com**。收到授权后粘贴进去就能记账了。没有授权时账本只能查看。授权从粘贴那一刻开始计时。
 
 ## 升级
 
@@ -35,7 +35,7 @@ shasum -a 256 ~/Downloads/House-of-Cards.dmg
 
 ## 联系
 
-授权、续费和问题：zhouzhaoyu111@gmail.com
+授权、续费和问题：hello@houseofcardsapp.com
 
 ---
 
@@ -43,6 +43,6 @@ shasum -a 256 ~/Downloads/House-of-Cards.dmg
 
 - **Download:** [House-of-Cards.dmg](https://github.com/DonkeyBoy001/house-of-cards-releases/releases/latest/download/House-of-Cards.dmg) (Apple silicon Macs, macOS 12 or later).
 - **Install:** open the DMG and drag House of Cards into Applications. The first time, macOS says it cannot verify the app (it is not registered with Apple): click Done, then System Settings → Privacy & Security → scroll down → Open Anyway next to House of Cards, enter your Mac password, and Open Anyway again. On macOS 14 or earlier, right-click the app in Applications and choose Open. Only once.
-- **Activate:** sign up, then Settings → License: fill in your club and contact details, create a request code and email it to zhouzhaoyu111@gmail.com. Paste the license you get back. Without a license the ledger is read-only.
+- **Activate:** sign up, then Settings → License: fill in your club and contact details, create a request code and email it to hello@houseofcardsapp.com. Paste the license you get back. Without a license the ledger is read-only.
 - **Update:** drag the new app over the old one. Your ledger, accounts and license are kept. If the new version asks to use the Keychain, enter your Mac password and click Always Allow.
-- **Contact:** licenses, renewals and questions: zhouzhaoyu111@gmail.com
+- **Contact:** licenses, renewals and questions: hello@houseofcardsapp.com
